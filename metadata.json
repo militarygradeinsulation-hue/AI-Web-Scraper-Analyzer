@@ -1,0 +1,6 @@
+{
+  "name": "AI Web Scraper & Analyzer",
+  "description": "An application that scrapes web content from a URL and allows users to ask questions about the content using the Gemini API. It provides a Firecrawl-like interface for web data extraction and analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
